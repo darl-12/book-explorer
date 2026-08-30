@@ -1,6 +1,6 @@
 function SearchBar({ value, onChange, onSubmit, className = '', placeholder }) {
   function handleSubmit(event) {
-    event.preventDefault(); // stop the page from reloading
+    event.preventDefault(); 
     onSubmit();
   }
 
