@@ -38,7 +38,6 @@ function Results({
 
         {!loading && error && (
           <div className="state-block">
-            <p className="state-title">Something went wrong</p>
             <p>{error}</p>
           </div>
         )}
