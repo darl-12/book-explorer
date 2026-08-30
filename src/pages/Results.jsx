@@ -44,8 +44,7 @@ function Results({
 
         {!loading && !error && books.length === 0 && (
           <div className="state-block">
-            <p className="state-title">No books found.</p>
-            <p>Try a different title or author.</p>
+            <p>No books found. Try a different title or author.</p>
           </div>
         )}
 
