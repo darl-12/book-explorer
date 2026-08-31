@@ -31,7 +31,7 @@ export function useBookSearch(submittedQuery) {
         const response = await fetch(url)
 
         if (!response.ok) {
-          throw new Error('Something went wrong while fetching books. Please try again.')
+          throw new Error('No books found. Try a different title or author.')
         }
 
         const data = await response.json()

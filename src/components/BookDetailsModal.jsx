@@ -98,17 +98,20 @@ function BookDetailsModal({ book, onClose }) {
             )}
 
             {!loading && !error && (
-              <div className="subject-tags">
-                {subjects.length > 0 ? (
-                  subjects.map((subject) => (
-                    <span className="subject-tag" key={subject}>
-                      {subject}
-                    </span>
-                  ))
-                ) : (
-                  <span className="subject-tag">No genre tags available</span>
-                )}
-              </div>
+              <>
+                <h3>Genres</h3>
+                <div className="subject-tags">
+                  {subjects.length > 0 ? (
+                    subjects.map((subject) => (
+                      <span className="subject-tag" key={subject}>
+                        {subject}
+                      </span>
+                    ))
+                  ) : (
+                    <span className="subject-tag">No genre tags available</span>
+                  )}
+                </div>
+              </>
             )}
           </div>
         </div>
